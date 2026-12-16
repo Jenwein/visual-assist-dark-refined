@@ -1,0 +1,83 @@
+# 主题配置：改颜色只改这个文件，然后重新运行 build_theme.py。
+# 颜色格式 #AARRGGBB（AA 是不透明度，FF 为不透明）或 #RRGGBB。
+
+[theme]
+name = "Visual Assist Dark Refined"
+version = "1.0.0"
+publisher = "Jenwein"
+description = "Visual Assist style dark theme for Visual Studio 2026. Based on Visual Assist Dark Theme by Ivan Dmitryiyev (MIT)."
+theme_guid = "5b0f3c52-8d0e-4c39-9d5e-2f4b7f0a6c18"
+vsix_id = "VisualAssistDarkRefined.5b0f3c52-8d0e-4c39-9d5e-2f4b7f0a6c18"
+# 主题未定义的颜色取自 VS 自带的 Dark。
+fallback_guid = "1ded0138-47ce-435e-84ef-9ec1f439b749"
+# 基础主题里这些分类整体不用，由 Dark 提供。
+drop_categories = ["Decorative"]
+
+# 每个 [colors."分类"] 下：名字 = "背景色"，或 { bg = "...", fg = "..." }。
+# 高亮类（MarkerFormatDefinition/*）的 fg 是边框颜色。
+
+# ---------- 点击符号时的高亮 ----------
+[colors."Text Editor MEF Items"]
+# C++ 定义处
+"MarkerFormatDefinition/CppHighlightedDefinition" = { bg = "#474747", fg = "#7A7A7A" }
+# C# 等语言的定义处、写入处
+"MarkerFormatDefinition/HighlightedDefinition" = { bg = "#474747", fg = "#7A7A7A" }
+"MarkerFormatDefinition/HighlightedWrittenReference" = { bg = "#474747", fg = "#1E1E1E" }
+# 调用处
+"MarkerFormatDefinition/HighlightedReference" = { bg = "#474747", fg = "#1E1E1E" }
+
+# ---------- 编辑器 ----------
+"CppAttributesSyntacticTokenFormat" = { fg = "#FFD700" }
+"operator - overloaded" = { fg = "#FF8000" }
+"VBUserTypeClassificationFormat" = { fg = "#FFD700" }
+"roslyn test code" = { bg = "#505050" }
+"outlining.square" = { bg = "#2B2B2B" }
+"outlining.chevron.expanded" = { bg = "#2B2B2B", fg = "#DCDCDC" }
+"outlining.chevron.collapsed" = { bg = "#2B2B2B", fg = "#DCDCDC" }
+"Suggestion Margin" = { bg = "#2B2B2B" }
+"StickyScroll Background" = { bg = "#303030" }
+"OverviewMarginBackground" = { bg = "#2B2B2B" }
+"OverviewMarginScrollButtons" = { bg = "#2B2B2B" }
+"OverviewMarginScrollButtonsMouseOver" = { bg = "#2B2B2B" }
+"OverviewMarginScrollButtonsMouseDown" = { bg = "#2B2B2B" }
+
+[colors."Text Editor Text Manager Items"]
+"Indicator Margin" = { bg = "#2B2B2B" }
+
+[colors."Text Editor Language Service Items"]
+"User Types" = { fg = "#FFD700" }
+"User Types(Value types)" = { fg = "#FFD700" }
+"User Types(Interfaces)" = { fg = "#FFD700" }
+"User Types(Delegates)" = { fg = "#FFD700" }
+"User Types(Type parameters)" = { fg = "#FFD700" }
+
+# ---------- 窗口标题栏、标签页、状态栏 ----------
+[colors."ShellInternal"]
+EnvironmentHeader = "#303030"
+EnvironmentHeaderInactive = "#252525"
+EnvironmentTab = "#303030"
+EnvironmentTabInactive = "#252525"
+EnvironmentBody = "#252525"
+EnvironmentBodyText = "#FFFFFF"
+EnvironmentBorder = "#A79CF1"
+StatusBarBackgroundFillRest = "#303030"
+StatusBarBackgroundFillBuilding = "#3F3682"
+StatusBarBackgroundFillDebugging = "#7A2101"
+StatusBarBackgroundFillSolutionLoading = "#003B6A"
+
+# ---------- 按钮、链接、强调色 ----------
+[colors."Shell"]
+AccentFillSecondary = "#E5A79CF1"
+AccentFillTertiary = "#CCA79CF1"
+AccentFillSenary = "#1FA79CF1"
+AccentTextFillPrimary = "#D2CCF8"
+AccentTextFillSecondary = "#D2CCF8"
+TextOnAccentFillDisabled = "#80000000"
+HyperlinkFillDisabled = "#5DFFFFFF"
+SystemFillAttention = "#60CDFF"
+CardBackgroundFillTertiary = "#12FFFFFF"
+SmokeFillInverse = "#B21C1C1C"
+ControlOnImageFillDisabled = "#001E1E1E"
+
+[colors."Environment"]
+StatusBarNoSolution = { bg = "#303030", fg = "#FAFAFA" }

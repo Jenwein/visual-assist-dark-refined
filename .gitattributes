@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.pkgdef binary
+*.vsix binary
+*.png binary
